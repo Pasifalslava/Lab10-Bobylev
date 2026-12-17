@@ -4,25 +4,18 @@ class Program
 {
     static void Main()
     {
-        int[] numbers = { 4, 7, 12, 5, 18 };
+        int[] numbers = { 3, 8, 12, 5, 7, 10, 15, 4 };
 
-        Console.WriteLine("Исходный массив (foreach):");
+        int count = 0;
+
         foreach (int number in numbers)
         {
-            Console.WriteLine(number);
+            if (number % 2 == 0)
+            {
+                count++;
+            }
         }
 
-        Console.WriteLine("\nИндексы и значения (for):");
-        for (int i = 0; i < numbers.Length; i++)
-        {
-            Console.WriteLine($"Индекс: {i}, значение: {numbers[i]}");
-            numbers[i] = numbers[i] + 1;
-        }
-
-        Console.WriteLine("\nИзменённый массив (+1):");
-        foreach (int number in numbers)
-        {
-            Console.WriteLine(number);
-        }
+        Console.WriteLine($"Количество чётных чисел: {count}");
     }
 }
