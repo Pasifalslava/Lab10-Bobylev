@@ -4,18 +4,18 @@ class Program
 {
     static void Main()
     {
-        int[] numbers = { 3, 8, 12, 5, 7, 10, 15, 4 };
+        int[] numbers = { -4, 12, 7, -2, 15, 0, 9, -6 };
 
-        int count = 0;
+        int sum = 0;
 
         foreach (int number in numbers)
         {
-            if (number % 2 == 0)
+            if (number > 0)
             {
-                count++;
+                sum += number;
             }
         }
 
-        Console.WriteLine($"Количество чётных чисел: {count}");
+        Console.WriteLine($"Сумма положительных чисел: {sum}");
     }
 }
