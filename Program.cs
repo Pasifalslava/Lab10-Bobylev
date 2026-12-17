@@ -4,18 +4,25 @@ class Program
 {
     static void Main()
     {
-        int[] numbers = { 5, 12, 18, 7, 25, 10, 4, 15 };
+        int[] numbers = { 4, 7, 12, 5, 18 };
 
-        int sum = 0;
-
+        Console.WriteLine("Исходный массив (foreach):");
         foreach (int number in numbers)
         {
-            if (number >= 10)
-            {
-                sum += number;
-            }
+            Console.WriteLine(number);
         }
 
-        Console.WriteLine($"Сумма чисел >= 10: {sum}");
+        Console.WriteLine("\nИндексы и значения (for):");
+        for (int i = 0; i < numbers.Length; i++)
+        {
+            Console.WriteLine($"Индекс: {i}, значение: {numbers[i]}");
+            numbers[i] = numbers[i] + 1;
+        }
+
+        Console.WriteLine("\nИзменённый массив (+1):");
+        foreach (int number in numbers)
+        {
+            Console.WriteLine(number);
+        }
     }
 }
