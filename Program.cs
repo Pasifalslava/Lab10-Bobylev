@@ -4,18 +4,18 @@ class Program
 {
     static void Main()
     {
-        string[] subjects =
-        {
-            "Математика",
-            "Информатика",
-            "Физика",
-            "История",
-            "Английский язык"
-        };
+        int[] numbers = { 5, 12, 18, 7, 25, 10, 4, 15 };
 
-        foreach (string subject in subjects)
+        int sum = 0;
+
+        foreach (int number in numbers)
         {
-            Console.WriteLine($"Я изучаю предмет: {subject}");
+            if (number >= 10)
+            {
+                sum += number;
+            }
         }
+
+        Console.WriteLine($"Сумма чисел >= 10: {sum}");
     }
 }
